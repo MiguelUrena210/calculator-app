@@ -126,3 +126,6 @@ Backend report: `backend/coverage.html`. Frontend summary prints in the terminal
 - Operand pointers distinguish a missing value from zero.
 - Key presses are queued so fast typing stays in order.
 - Numbers are `float64`, so very large or precise decimals can lose accuracy.
+
+## Claude Chat
+https://claude.ai/share/b0d58b25-394f-4f95-aa33-113306f20346
